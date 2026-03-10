@@ -1,0 +1,324 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  /* font-family: sans-serif,serif; */
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 50px;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #ffffff;
+  padding: 10px 20px;
+}
+.list {
+  display: flex;
+  gap: 15px;
+}
+
+a {
+  text-decoration: none;
+  color: #141010;
+  font-weight: 400;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  padding: 5px;
+}
+
+.btn {
+  padding: 8px 16px;
+  background-color: #00bafc;
+  color: #fff9f9;
+  border: none;
+  border-radius: 4px;
+}
+
+.hiro {
+  margin: 50px 00;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  /* font-family:  */
+}
+.hiro-text {
+  max-width: 500px;
+}
+.hiro-text-page {
+  margin: 20px 0;
+}
+.section-page {
+  margin-top: 30px;
+  text-align: center;
+}
+.section-top {
+  align-items: center;
+  text-align: center;
+  max-width: 720px;
+  margin: 0 auto;
+}
+.section-title {
+  margin-bottom: 20px;
+}
+.section-list {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 50px;
+  padding: 30px;
+}
+.section-item {
+  text-align: center;
+  border: 1px solid #838181;
+  border-radius: 5px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  padding: 20px;
+}
+.section_button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+}
+.section_button a {
+  text-decoration: underline;
+  color: #4bacfb;
+}
+
+.service {
+  text-align: center;
+  padding: 50px 0;
+}
+.service_title p {
+  width: 500px;
+  padding: 15px 0;
+  margin: 0 auto;
+}
+
+.service_list {
+  list-style: none;
+  margin: 0 auto;
+}
+.service_item {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+.service_item.reverse {
+  flex-direction: row-reverse;
+}
+
+.order_section {
+  padding: 40px;
+    width: 100%;
+    text-align: center;
+    background-color: #00bfff;
+}
+
+.order_title h3 {
+    color: white;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.order_title p {
+    color: white;
+    font-size: 15px;
+    line-height: 1.4;
+    margin-bottom: 30px;
+    opacity: 0.9;
+}
+
+/* Oq karta */
+.order_card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 5px;
+    max-width: 400px;
+    margin: 0 auto;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px; /* Elementlar orasidagi masofa */
+}
+
+/* Input va Select umumiy stili */
+input, select {
+    width: 100%;
+    padding: 15px;
+    background-color: #f4f4f4; /* Och kulrang fon */
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    outline: none;
+    color: #333;
+}
+
+/* Select uchun maxsus strelka */
+.order_select {
+    position: relative;
+}
+
+.order_select select {
+    appearance: none;
+    -webkit-appearance: none;
+    cursor: pointer;
+}
+
+.order_select::after {
+    content: "▼";
+    font-size: 12px;
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    pointer-events: none;
+    color: black;
+}
+
+/* Tugma stili */
+.btn {
+    background-color: #00bfff;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #0099cc;
+}
+
+
+
+.footer {
+    background-color: #1a1a1a; /* To'q rangli fon */
+    color: white;
+    padding: 60px 20px;
+    font-family: 'Arial', sans-serif;
+}
+
+.footer_container {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap; /* Mobil qurilmalar uchun */
+    gap: 40px;
+}
+
+.footer_col {
+    flex: 1;
+    min-width: 250px;
+}
+
+.footer_col h4 {
+    font-size: 20px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.footer_col p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #cccccc;
+}
+
+/* Ro'yxatlar stili */
+.footer_col ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer_col ul li {
+    margin-bottom: 10px;
+}
+
+.footer_col ul li a {
+    color: #cccccc;
+    text-decoration: none;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.footer_col ul li a:hover {
+    color: #00bfff;
+}
+
+/* Ikonkalar uchun stil */
+.social_links li a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.social_links img {
+    width: 20px;
+    height: 20px;
+    filter: invert(1); /* Ikonkalarni oq rangga o'tkazish uchun */
+}
+
+
+@media (max-width: 768px) {
+    .footer_container {
+        flex-direction: column;
+        text-align: left;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 900px) {
+  .hiro {
+    flex-direction: column;
+    gap: 20px;
+  }
+  .hiro-text {
+    max-width: 100%;
+    text-align: center;
+    padding-bottom: 20px;
+  }
+  .section-top {
+    max-width: 60%;
+  }
+  .section-list {
+    flex-direction: column;
+    align-items: center;
+  }
+}
